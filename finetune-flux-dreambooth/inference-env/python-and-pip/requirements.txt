@@ -24,7 +24,7 @@ matplotlib~=3.5.0
 tqdm~=4.66.3
 py-cpuinfo==5.0.0
 torch-tb-profiler~=0.4.0
-transformers==4.44.2
+transformers==4.52.1
 diffusers==0.30.1
 accelerate>=0.31.0
 sentencepiece
